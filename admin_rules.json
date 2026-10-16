@@ -1,0 +1,86 @@
+{
+  "enabled": true,
+  "rules": [
+    {
+      "id": "night",
+      "name": "Ночной режим 23:00",
+      "enabled": true,
+      "trigger": {
+        "type": "time",
+        "hour": 23,
+        "minute": 0,
+        "days": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      "action": {
+        "type": "dnd",
+        "mode": "on"
+      }
+    },
+    {
+      "id": "morning",
+      "name": "Утро 07:30 — обычный звук",
+      "enabled": true,
+      "trigger": {
+        "type": "time",
+        "hour": 7,
+        "minute": 30,
+        "days": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "action": {
+        "type": "dnd",
+        "mode": "off"
+      }
+    },
+    {
+      "id": "lowbat",
+      "name": "Батарея < 15% — уведомить",
+      "enabled": true,
+      "trigger": {
+        "type": "battery_below",
+        "level": 15
+      },
+      "action": {
+        "type": "notify",
+        "text": "Батарея ниже 15%!"
+      }
+    },
+    {
+      "id": "charge_notify",
+      "name": "Зарядка — уведомление",
+      "enabled": true,
+      "trigger": {
+        "type": "power_connected"
+      },
+      "action": {
+        "type": "notify",
+        "text": "⚡ Зарядка пошла! Автопилот работает."
+      }
+    },
+    {
+      "id": "charge_speak",
+      "name": "Зарядка — голос",
+      "enabled": true,
+      "trigger": {
+        "type": "power_connected"
+      },
+      "action": {
+        "type": "speak",
+        "text": "Зарядка пошла"
+      }
+    }
+  ]
+}

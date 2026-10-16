@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Autopilot" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">#7A5CFF</item>
+        <item name="colorPrimaryVariant">#5C3FE0</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="android:statusBarColor">#0F0F14</item>
+    </style>
+</resources>
